@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: speechrecognition
+Bundle-Name: Speech Recognition Service
+Bundle-Version: 1.0.9
+Package-Type: Web-Service
+
+Name: speechrecognition/speechrecognition.spec
+Web-Service: True
+
