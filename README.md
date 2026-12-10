@@ -4,6 +4,8 @@ A Servoy ng2 web service plugin that brings browser-native speech recognition to
 
 > ⚠️ **Browser compatibility:** Chrome and Edge only. Firefox and Safari/iOS are not supported.
 
+**Servoy compatibility:** Servoy 2025.x and 2026.03 or later (Angular 17 – 21). Verified against the Angular 21.2 linker used by Servoy 2026.03 / 2026.06 / 2026.12.
+
 ---
 
 ## Installation
@@ -195,6 +197,18 @@ speechrecognition.zip
             └── speechrecognition/
                 └── speechrecognition.service.d.ts
 ```
+
+---
+
+## Changelog
+
+### 1.1.0
+- Compatible with Servoy 2026.03+ (Angular 21.2): `peerDependencies` relaxed from `^17` to `>=17.0.0`, so npm/pnpm builds no longer flag a peer-version mismatch.
+- Removed the unused `ServoyPublicService` injection; the service no longer depends on `@servoy/public`.
+- Fix: `onStatusChange` no longer fires `'stopped'` twice after `stopRecognition()`.
+
+### 1.0.9
+- Initial public version.
 
 ---
 

@@ -1,8 +1,5 @@
-import { ServoyPublicService } from '@servoy/public';
 import * as i0 from '@angular/core';
 export declare class SpeechRecognitionService {
-    private servoyService;
-    constructor(servoyService: ServoyPublicService);
     startRecognition(language?: string, onResult?: (...args: unknown[]) => void, onError?: (...args: unknown[]) => void, keepListening?: boolean, silenceTimeout?: number, confidenceThreshold?: number, onInterimResult?: (...args: unknown[]) => void, onStatusChange?: (...args: unknown[]) => void): boolean;
     stopRecognition(): void;
     pauseRecognition(): boolean;
