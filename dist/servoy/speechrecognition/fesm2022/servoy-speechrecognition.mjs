@@ -1,10 +1,8 @@
 import * as i0 from '@angular/core';
 import { Injectable } from '@angular/core';
-import * as i1 from '@servoy/public';
 
 class SpeechRecognitionService {
-    constructor(servoyService) {
-        this.servoyService = servoyService;
+    constructor() {
         this.recognition = null;
         this.status = 'idle';               // 'idle' | 'listening' | 'paused' | 'stopped'
         this.shouldKeepListening = false;
@@ -176,7 +174,7 @@ class SpeechRecognitionService {
                         }
                     }
                 }, 200);
-            } else if (this.status !== 'paused') {
+            } else if (this.status !== 'paused' && this.status !== 'stopped') {
                 this.setStatus('stopped');
             }
         };
@@ -310,9 +308,9 @@ class SpeechRecognitionService {
         this.lastResult = null;
     }
 
-    static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "17.3.12", ngImport: i0, type: SpeechRecognitionService, deps: [{ token: i1.ServoyPublicService }], target: i0.ɵɵFactoryTarget.Injectable }); }
+    static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "17.3.12", ngImport: i0, type: SpeechRecognitionService, deps: [], target: i0.ɵɵFactoryTarget.Injectable }); }
     static { this.ɵprov = i0.ɵɵngDeclareInjectable({ minVersion: "12.0.0", version: "17.3.12", ngImport: i0, type: SpeechRecognitionService }); }
 }
-i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "17.3.12", ngImport: i0, type: SpeechRecognitionService, decorators: [{ type: Injectable }], ctorParameters: () => [{ type: i1.ServoyPublicService }] });
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "17.3.12", ngImport: i0, type: SpeechRecognitionService, decorators: [{ type: Injectable }] });
 
 export { SpeechRecognitionService };
